@@ -26,3 +26,8 @@ This will show the `.replit` file, which is the config for the project.
 ![image](https://github.com/user-attachments/assets/a9be2407-1991-4be7-9773-808222e60528)
 
 Open this file and change `modules = ["python-3.11"]` to `modules = ["python-3.12"]`.
+![image](https://github.com/user-attachments/assets/8e911587-07c3-47f2-983b-f2caf5193b42)
+
+Once you have done this, hit `Ctrl+S`. Congrats! You're halfway there.
+
+## Installing Domain98
