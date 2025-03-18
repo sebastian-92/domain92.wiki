@@ -31,3 +31,9 @@ Open this file and change `modules = ["python-3.11"]` to `modules = ["python-3.1
 Once you have done this, hit `Ctrl+S`. Congrats! You're halfway there.
 
 ## Installing Domain92
+
+In Replit, click the plus sign to open a new "tab"
+![image](https://github.com/user-attachments/assets/5d979820-59e5-4561-ae56-ba6359706cc9)
+
+Search for the Shell and click on it.
+![image](https://github.com/user-attachments/assets/5b94650e-e9f3-4eb5-b83b-dcd646c3e2d6)
