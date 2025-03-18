@@ -30,4 +30,4 @@ Open this file and change `modules = ["python-3.11"]` to `modules = ["python-3.1
 
 Once you have done this, hit `Ctrl+S`. Congrats! You're halfway there.
 
-## Installing Domain98
+## Installing Domain92
