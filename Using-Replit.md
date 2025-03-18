@@ -43,6 +43,8 @@ Type
 pip install domain92 socks5
 ```
 ### This next step is optional, but required if you want auto solve captcha:
+**UPDATE!:** Tesseract will be included automatically from version 1.1.0 and up!
+
 Then, type
 ```bash
 tesseract
