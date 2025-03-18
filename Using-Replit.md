@@ -21,6 +21,8 @@ To do this, click the ![image](https://github.com/user-attachments/assets/c9369e
 
 Then, click the three dots and select `Show Hidden Files` 
 ![image](https://github.com/user-attachments/assets/72c077c1-4879-4345-8cd6-7dc9bae0aa86)
+
 This will show the `.replit` file, which is the config for the project. 
 ![image](https://github.com/user-attachments/assets/a9be2407-1991-4be7-9773-808222e60528)
+
 Open this file and change `modules = ["python-3.11"]` to `modules = ["python-3.12"]`.
