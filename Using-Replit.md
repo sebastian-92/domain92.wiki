@@ -1,6 +1,6 @@
 # ⚠️WIP⚠️
 
-Using Replit is very simple. [Sign up for Replit here!](https://replit.com) 
+Using Replit is very simple, which is why I like it. [Sign up for Replit here!](https://replit.com) 
 
 Once you have signed up, click 
 ![image](https://github.com/user-attachments/assets/c6288945-29cc-4a0d-9d27-08345b723f4a).
@@ -50,4 +50,5 @@ and select the one that is named `tesseract` with no numbers:
 ![image](https://github.com/user-attachments/assets/4d6e27b7-53ed-461a-972a-72e26ec99acf)
 
 
-## You're done!
+## You're done! 
+Check out [Usage](https://github.com/xXBlackPlasmaXx/domain92-wiki/wiki/Usage#usage) for instructions on how to use the tool. Use `--auto` since we have installed `tesseract`
