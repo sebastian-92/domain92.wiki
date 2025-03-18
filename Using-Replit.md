@@ -42,3 +42,12 @@ Type
 ```bash 
 pip install domain92 socks5
 ```
+Then, type
+```bash
+tesseract
+```
+and select the one that is named `tesseract` with no numbers:
+![image](https://github.com/user-attachments/assets/4d6e27b7-53ed-461a-972a-72e26ec99acf)
+
+
+## You're done!
