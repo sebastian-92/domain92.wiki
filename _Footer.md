@@ -1,1 +1,1 @@
-# **⚠️I am only human, I make mistakes too. Let me know of any mistakes. ⚠️**
+# **⚠️I am only human, I make mistakes too. Please let me know of any mistakes. ⚠️**
