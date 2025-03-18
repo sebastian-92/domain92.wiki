@@ -1,7 +1,26 @@
-# Coming soon.
+# ⚠️WIP⚠️
 
 Using Replit is very simple. [Sign up for Replit here!](https://replit.com) 
 
 Once you have signed up, click 
-![image](https://github.com/user-attachments/assets/c6288945-29cc-4a0d-9d27-08345b723f4a)
-.
+![image](https://github.com/user-attachments/assets/c6288945-29cc-4a0d-9d27-08345b723f4a).
+
+Press `Choose a Template` 
+![image](https://github.com/user-attachments/assets/f554135d-aa02-4a95-981c-8e716679cf80)
+
+Choose `Python` as your template. 
+![image](https://github.com/user-attachments/assets/1285a885-253b-496b-aa0a-37c0ac2ef2ff)
+
+Name your project and click `Create App`.
+
+## Changing Python Version
+
+Once you are in your app, the python version will be incompatible with Domain92, so we need to change it.
+To do this, click the ![image](https://github.com/user-attachments/assets/c9369e4c-0cde-4e1d-92b6-103e034a49e9) `Open Files` button.
+
+
+Then, click the three dots and select `Show Hidden Files` 
+![image](https://github.com/user-attachments/assets/72c077c1-4879-4345-8cd6-7dc9bae0aa86)
+This will show the `.replit` file, which is the config for the project. 
+![image](https://github.com/user-attachments/assets/a9be2407-1991-4be7-9773-808222e60528)
+Open this file and change `modules = ["python-3.11"]` to `modules = ["python-3.12"]`.
