@@ -39,4 +39,5 @@ Search for the Shell and click on it.
 ![image](https://github.com/user-attachments/assets/5b94650e-e9f3-4eb5-b83b-dcd646c3e2d6)
 
 Type ```bash
-pip install domain92 socks5```
+pip install domain92 socks5
+```
