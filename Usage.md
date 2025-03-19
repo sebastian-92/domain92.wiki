@@ -26,7 +26,10 @@ Specifies the webhook URL. Use "none" to not ask.
 domain92 --webhook https://example.com/webhook
 ```
 This will use the specified webhook URL.
-
+```bash
+domain92 --webhook none
+```
+This will not even ask you about a webhook.
 #### --use_proxy
 Uses a proxy (default uses 127.0.0.1:9050).
 ```bash
@@ -93,4 +96,4 @@ This will use Tesseract to automatically solve captchas.
 
 ## ip blocked?
 if you are IP blocked, it will come up with an error along the lines of "Account does not exist" immediately after activating the account, while trying to log in.
-- use `--use_proxy` and `--proxy` to avoid this
+- use `--use_proxy` and `--proxy` with a socks5 proxy to avoid this
