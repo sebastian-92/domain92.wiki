@@ -21,4 +21,4 @@ See [Usage](https://github.com/xXBlackPlasmaXx/domain92-wiki/wiki/Usage) for in-
 ```
 domain92 -h
 ```
-to see all your options quickly
+to see all your options quickly.
