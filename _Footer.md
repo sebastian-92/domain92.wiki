@@ -1,2 +1,2 @@
 > [!WARNING]
->⚠️I am only human, I make mistakes too. Please let me know of any mistakes.
+>⚠️We are only human, WE make mistakes too. Please let us know of any mistakes.
