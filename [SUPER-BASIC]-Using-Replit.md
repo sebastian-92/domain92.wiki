@@ -56,4 +56,4 @@ and select the one that is named `tesseract` with no numbers:
 
 
 ## You're done! 
-Check out [Usage](https://github.com/xXBlackPlasmaXx/domain92-wiki/wiki/Usage#usage) for instructions on how to use the tool. Use `--auto` since we have installed `tesseract`
+Check out [Usage](https://github.com/xXBlackPlasmaXx/domain92-wiki/wiki/Usage#usage) for instructions on how to use the tool. 
