@@ -18,4 +18,4 @@ You can use it with
 ```
 py -m domain92 -h
 ```
-See [Usage](https://github.com/xXBlackPlasmaXx/domain92-wiki/wiki/Usage) for in-depth instructions on usage
+See [Usage](https://github.com/sebastian-92/domain92/wiki/Usage) for in-depth instructions on usage
