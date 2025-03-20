@@ -95,5 +95,5 @@ domain92 --auto
 This will use Tesseract to automatically solve captchas.
 
 ## ip blocked?
-if you are IP blocked, it will come up with an error along the lines of "Account does not exist" immediately after activating the account, while trying to log in.
+if you are IP blocked, it will come up with an error along the lines of "Username and password invalid" immediately after activating the account, while trying to log in.
 - use `--use_proxy` and `--proxy` with a socks5 proxy to avoid this
