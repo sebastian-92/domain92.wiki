@@ -17,8 +17,8 @@ For latest updates, install directly from the github repository:
 pip install git+https://github.com/sebastian-92/domain92 --force-reinstall
 ```
 ## All done!
-See [Usage](https://github.com/xXBlackPlasmaXx/domain92-wiki/wiki/Usage) for in-depth instructions, or run
+See [Usage](https://github.com/sebastian-92/domain92/wiki/Usage) for in-depth instructions, or run
 ```
 domain92 -h
 ```
-to see all your options quickly.
+to see all the options.
