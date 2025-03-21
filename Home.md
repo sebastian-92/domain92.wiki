@@ -1,7 +1,7 @@
 > [!warning] 
 > 🚧🏗️This wiki is under construction. There may be incorrect or incomplete information.🏗️🚧
 ---
-![image](https://github.com/user-attachments/assets/80ad9441-c12b-4d2e-97aa-5098d6649e51)
+![image](https://github.com/user-attachments/assets/5a3a83af-d999-4c39-a720-6b69a56805b1)
 
 Welcome to the domain92 wiki!
 
