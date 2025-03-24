@@ -51,6 +51,7 @@ Uses a local tor proxy, requires tor to be installed and running to work. Automa
 domain92 --use_tor
 ```
 If the control port on 9051 is not open, identity will not be rotated.
+See [TOR usage](https://github.com/sebastian-92/domain92/wiki/TOR-Usage) for instructions.
 #### --silent
 Suppresses output other than showing the captchas.
 ```bash
