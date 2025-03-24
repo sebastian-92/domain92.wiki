@@ -5,7 +5,14 @@ Displays the help message.
 ```bash
 domain92 -h
 ```
-
+#### -v, --version
+Displays the version number
+```bash
+domain92 -v
+```
+```bash
+domain92 --version
+```
 #### --number
 Specifies the number of links to generate.
 ```bash
@@ -30,20 +37,20 @@ This will use the specified webhook URL.
 domain92 --webhook none
 ```
 This will not even ask you about a webhook.
-#### --use_proxy
-Uses a proxy (default uses 127.0.0.1:9050).
-```bash
-domain92 --use_proxy
-```
-This will use the default proxy `127.0.0.1:9050`.
 
 #### --proxy
-Specifies a custom SOCKS5 external proxy or a different port for Tor.
+Specifies a custom proxy
 ```bash
 domain92 --proxy socks5://custom.proxy:1080
 ```
 This will use the specified custom proxy.
 
+#### --use_tor
+Uses a local tor proxy, requires tor to be installed and running to work. Automatically rotates identity if applicable.
+```bash
+domain92 --use_tor
+```
+If the control port on 9051 is not open, identity will not be rotated.
 #### --silent
 Suppresses output other than showing the captchas.
 ```bash
@@ -96,4 +103,8 @@ This will use Tesseract to automatically solve captchas.
 
 ## ip blocked?
 if you are IP blocked, it will come up with an error along the lines of "Username and password invalid" immediately after activating the account, while trying to log in.
-- use `--use_proxy` and `--proxy` with a socks5 proxy to avoid this
+- use `--proxy` with a socks5 proxy to avoid this, or set up `--use_tor`
+
+## removed/deprecated commands
+## --use_proxy (<1.1.1)
+Used to be required for --proxy, is no longer required.
