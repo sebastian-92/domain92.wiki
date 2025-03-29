@@ -1,4 +1,5 @@
 ## Tor usage instructions
+### reccomended versions: 1.1.2.2+
 In order to use the flag `--use_tor`, there is some setup required.
 ## *Linux instructions only, for now* 
 ### Basic tor setup
