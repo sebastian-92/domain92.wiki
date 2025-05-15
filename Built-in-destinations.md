@@ -21,7 +21,7 @@ Breakium
 
 BrunysIXLWork
 
-Canlite (3kh0 v5)
+Canlite
 
 Catway
 
