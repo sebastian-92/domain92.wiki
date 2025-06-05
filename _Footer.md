@@ -1,3 +1,1 @@
-> [!WARNING]
->⚠️We are fucking gay.
-who put this bro
+Ay i got this project packaged and working in a .exe cause why not - LexLeethor / Pi 5
