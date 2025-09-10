@@ -1,6 +1,6 @@
 > [!warning] 
 > 🚧🏗️This wiki is under construction. There may be incorrect or incomplete information.🏗️🚧
-
+## Note: This method no longer works, Replit now blocks temp mail services :(
 Using Replit is very simple, which is why I like it. [Sign up for Replit here!](https://replit.com) 
 
 Once you have signed up, click 
